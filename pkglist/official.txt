@@ -324,5 +324,6 @@ zig
 zip
 zls
 zoxide
+zram-generator
 zsh
 zsh-completions
