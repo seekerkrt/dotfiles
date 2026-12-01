@@ -40,11 +40,7 @@
       "Read(~/.ssh/**)"
     ],
     "blockWritesOutsideWorkingDirectories": true,
-    "additionalDirectories": [
-      "/ramdisk",
-      "~/handoffs",
-      "~/scratch"
-    ],
+    "additionalDirectories": ["/ramdisk", "~/handoffs", "~/scratch"],
     "allow": [
       "Bash(ctest *)",
       "Bash(docker container ls -a)",
@@ -106,20 +102,18 @@
     "autoAllowBashIfSandboxed": false,
     "allowUnsandboxedCommands": true,
     "network": {
-      "allowedDomains": [
-        "github.com",
-        "api.github.com",
-        "gitlab.com"
-      ]
+      "allowedDomains": ["github.com", "api.github.com", "gitlab.com"]
     },
     "filesystem": {
-      "allowWrite": [
-        "/ramdisk"
-      ],
+      "allowWrite": ["/ramdisk"],
       "denyRead": [
         "~/.config/gh",
         "~/.gnupg",
-        "~/.ssh"
+        "~/.ssh",
+        "~/**/.env",
+        "~/**/.env.*",
+        "/ramdisk/**/.env",
+        "/ramdisk/**/.env.*"
       ]
     },
     "excludedCommands": [
