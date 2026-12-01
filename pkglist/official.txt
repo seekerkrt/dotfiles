@@ -240,6 +240,7 @@ ruby-stdlib
 ruff
 rust-analyzer
 rust-src
+samba
 sbctl
 sccache
 sd
@@ -256,6 +257,7 @@ stow
 strace
 stylua
 sweeper
+swtpm
 sysstat
 systemsettings
 taplo-cli
@@ -272,6 +274,7 @@ ufw
 unrar
 unrtf
 vim
+virt-firmware
 virt-manager
 virt-viewer
 virtualbox
