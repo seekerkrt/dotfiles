@@ -46,7 +46,7 @@ export LANG=ja_JP.UTF-8
 # export LANG=en_US.UTF-8
 
 # Custom PATH
-export PATH="$PATH:$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.local/npm-global/bin"
+export PATH="$PATH:$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.local/npm-global/bin:$HOME/.go/bin"
 # RubyGems user executables
 export PATH="$(ruby -e 'require "rubygems"; print Gem.user_dir')/bin:$PATH"
 # systemd user service で起動する ssh-agent の socket を参照する。
