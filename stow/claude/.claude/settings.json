@@ -8,39 +8,7 @@
     "commit": "",
     "pr": ""
   },
-  "statusLine": {
-    "type": "command",
-    "command": "$HOME/.local/npm-global/bin/ccstatusline",
-    "padding": 0
-  },
-  "enabledPlugins": {
-    "clangd-lsp@claude-plugins-official": true,
-    "pyright-lsp@claude-plugins-official": true
-  },
-  "language": "Japanese",
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "xhigh"
-    }
-  },
-  "tui": "fullscreen",
-  "autoMemoryEnabled": false,
-  "theme": "dark",
-  "autoCompactEnabled": true,
   "permissions": {
-    "defaultMode": "auto",
-    "disableBypassPermissionsMode": "disable",
-    "deny": [
-      "Bash(gh pr merge *)",
-      "Bash(sudo:*)",
-      "Read(**/.env)",
-      "Read(**/.env.*)",
-      "Read(~/.config/gh/**)",
-      "Read(~/.gnupg/**)",
-      "Read(~/.ssh/**)"
-    ],
-    "blockWritesOutsideWorkingDirectories": true,
-    "additionalDirectories": ["/ramdisk", "~/handoffs", "~/scratch"],
     "allow": [
       "Bash(ctest *)",
       "Bash(docker container ls -a)",
@@ -78,6 +46,15 @@
       "Bash(git ls-remote origin refs/heads/develop)",
       "Bash(make *)"
     ],
+    "deny": [
+      "Bash(gh pr merge *)",
+      "Bash(sudo:*)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(~/.config/gh/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.ssh/**)"
+    ],
     "ask": [
       "Bash(dangerouslyDisableSandbox:true)",
       "Bash(gh pr create *)",
@@ -94,18 +71,42 @@
       "Bash(git reset --hard *)",
       "Bash(git update-ref *)",
       "mcp__*"
+    ],
+    "defaultMode": "auto",
+    "disableBypassPermissionsMode": "disable",
+    "blockWritesOutsideWorkingDirectories": true,
+    "additionalDirectories": [
+      "/ramdisk",
+      "~/handoffs",
+      "~/scratch"
     ]
   },
+  "statusLine": {
+    "type": "command",
+    "command": "$HOME/.local/npm-global/bin/ccstatusline",
+    "padding": 0
+  },
+  "enabledPlugins": {
+    "clangd-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true
+  },
+  "language": "Japanese",
   "sandbox": {
     "enabled": true,
     "failIfUnavailable": true,
     "autoAllowBashIfSandboxed": false,
     "allowUnsandboxedCommands": true,
     "network": {
-      "allowedDomains": ["github.com", "api.github.com", "gitlab.com"]
+      "allowedDomains": [
+        "github.com",
+        "api.github.com",
+        "gitlab.com"
+      ]
     },
     "filesystem": {
-      "allowWrite": ["/ramdisk"],
+      "allowWrite": [
+        "/ramdisk"
+      ],
       "denyRead": [
         "~/.config/gh",
         "~/.gnupg",
@@ -155,5 +156,24 @@
       "git push gitlab *",
       "git push origin *"
     ]
-  }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    }
+  },
+  "tui": "fullscreen",
+  "autoMemoryEnabled": false,
+  "theme": "dark",
+  "autoCompactEnabled": true
 }
