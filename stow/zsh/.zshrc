@@ -76,9 +76,9 @@ alias ls="ls -F --color=auto"
 alias grep="grep --color=auto"
 alias egrep="egrep --color=auto"
 
-alias bat='bat --paging=auto'
-alias b='bat -n --paging=never'
-alias bl='bat -n --paging=always'
+#alias bat='bat --paging=auto'
+#alias b='bat -n --paging=never'
+#alias bl='bat -n --paging=always'
 alias eza='eza -F'
 alias agy-ide='antigravity-ide'
 # alias nvim='LC_MESSAGES=C nvim'

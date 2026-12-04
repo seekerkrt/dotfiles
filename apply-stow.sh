@@ -63,7 +63,7 @@ stow_one() {
         --ignore="$CLAUDE_CACHE_IGNORE" \
         "$pkg"
       ;;
-    vscode|gemini|antigravity)
+    vscode|gemini|antigravity|bat)
       # runtime/stateを同じtree配下に生成するため、package directoryをfoldしない
       stow -d "$STOW_DIR" -t "$TARGET_DIR" --no-folding "$pkg"
       ;;
