@@ -46,11 +46,40 @@ export LANG=ja_JP.UTF-8
 # export LANG=en_US.UTF-8
 
 # Custom PATH
+# ==================================================
+# PATH configuration
+# ==================================================
+
+# Remove duplicate entries
 typeset -U PATH path
-export PATH="$PATH:$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.local/npm-global/bin:$HOME/.go/bin:$HOME/.nix-profile/bin"
-# RubyGems user executables
-export PATH="$(ruby -e 'require "rubygems"; print Gem.user_dir')/bin:$PATH"
-# systemd user service で起動する ssh-agent の socket を参照する。
+
+# Remove inherited Nix profile paths
+path=("${(@)path:#$HOME/.nix-profile/bin}")
+path=("${(@)path:#/nix/var/nix/profiles/default/bin}")
+
+# High-priority paths
+path=(
+    "$(ruby -e 'require "rubygems"; print Gem.user_dir')/bin"
+    "${path[@]}"
+)
+
+# Additional paths
+path+=(
+    "$HOME/.local/bin"
+    "$HOME/.cargo/bin"
+    "$HOME/.local/npm-global/bin"
+    "$HOME/.go/bin"
+)
+
+# Nix packages (lowest priority)
+path+=(
+    "$HOME/.nix-profile/bin"
+    "/nix/var/nix/profiles/default/bin"
+)
+
+export PATH
+
+# SSH
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 
 # Gentoo eix
