@@ -175,6 +175,7 @@ namcap
 nano
 nasm
 neovim
+nix
 nlohmann-json
 nodejs
 noto-fonts-cjk
