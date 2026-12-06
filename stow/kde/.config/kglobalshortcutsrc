@@ -6,7 +6,7 @@ switch-to-activity-d55de5ad-9c50-45fa-bdd0-255c51f3be82=none,none,アクティ�
 Switch keyboard layout to 日本語=none,none,キーボードレイアウト 日本語 に切り替え
 Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,最後に使用したキーボードレイアウトに切り替え
 Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,次のキーボードレイアウトに切り替え
-_k_friendly_name=キーボードレイアウトの切り替え
+_k_friendly_name=Keyboard Layout Switcher
 
 [amarok]
 _k_friendly_name=Amarok
@@ -285,33 +285,33 @@ view_zoom_out=Meta+-,Meta+-,縮小(O)
 
 [kwin][$InverseAction]
 Cycle Overview=Cycle Overview Opposite
-Decrease Opacity=Increase Opacity
+Increase Opacity=Decrease Opacity
 MoveZoomDown=MoveZoomUp
 MoveZoomRight=MoveZoomLeft
 Switch One Desktop Down=Switch One Desktop Up
-Switch One Desktop to the Left=Switch One Desktop to the Right
-Switch Window Right=Switch Window Left
+Switch One Desktop to the Right=Switch One Desktop to the Left
+Switch Window Left=Switch Window Right
 Switch Window Up=Switch Window Down
 Switch to Next Desktop=Switch to Previous Desktop
-Switch to Previous Screen=Switch to Next Screen
-Switch to Screen Below=Switch to Screen Above
-Switch to Screen to the Right=Switch to Screen to the Left
-Walk Through Windows (Reverse)=Walk Through Windows
+Switch to Next Screen=Switch to Previous Screen
+Switch to Screen Above=Switch to Screen Below
+Switch to Screen to the Left=Switch to Screen to the Right
+Walk Through Windows=Walk Through Windows (Reverse)
 Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
 Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
-Walk Through Windows of Current Application Alternative=Walk Through Windows of Current Application Alternative (Reverse)
+Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
+Window Grow Horizontal=Window Shrink Horizontal
+Window Grow Vertical=Window Shrink Vertical
+Window Lower=Window Raise
 Window One Desktop Down=Window One Desktop Up
-Window One Desktop to the Right=Window One Desktop to the Left
+Window One Desktop to the Left=Window One Desktop to the Right
 Window One Screen Down=Window One Screen Up
 Window One Screen to the Left=Window One Screen to the Right
-Window Pack Down=Window Pack Up
 Window Pack Left=Window Pack Right
-Window Raise=Window Lower
-Window Shrink Horizontal=Window Grow Horizontal
-Window Shrink Vertical=Window Grow Vertical
-Window to Next Desktop=Window to Previous Desktop
+Window Pack Up=Window Pack Down
+Window to Previous Desktop=Window to Next Desktop
 Window to Previous Screen=Window to Next Screen
-view_zoom_in=view_zoom_out
+view_zoom_out=view_zoom_in
 
 [mediacontrol]
 _k_friendly_name=メディアコントローラー

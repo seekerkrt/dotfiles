@@ -36,8 +36,6 @@
       "Bash(gh run view *)",
       "Bash(gh workflow list *)",
       "Bash(gh workflow view *)",
-      "Bash(git add -- *)",
-      "Bash(git commit -m *)",
       "Bash(git diff --check *)",
       "Bash(git ls-remote *)",
       "Bash(git ls-remote --heads gitlab)",
@@ -61,7 +59,6 @@
       "Bash(git * push *)",
       "Bash(git add -- .)",
       "Bash(git add --all *)",
-      "Bash(git add -A *)",
       "Bash(git add .)",
       "Bash(git branch --delete *)",
       "Bash(git branch -D *)",
@@ -100,7 +97,8 @@
       "allowedDomains": [
         "github.com",
         "api.github.com",
-        "gitlab.com"
+        "gitlab.com",
+        "codeberg.org"
       ]
     },
     "filesystem": {
