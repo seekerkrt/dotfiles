@@ -45,6 +45,10 @@ export BROWSER=google-chrome-stable
 export LANG=ja_JP.UTF-8
 # export LANG=en_US.UTF-8
 
+# zstd
+export ZSTD_NBTHREADS=0
+export ZSTD_CLEVEL=3
+
 # Custom PATH
 # ==================================================
 # PATH configuration
