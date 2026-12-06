@@ -106,7 +106,6 @@
         "/ramdisk"
       ],
       "denyRead": [
-        "~/.config/gh",
         "~/.gnupg",
         "~/.ssh",
         "~/**/.env",
