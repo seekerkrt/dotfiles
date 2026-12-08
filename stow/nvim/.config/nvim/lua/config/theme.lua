@@ -59,7 +59,7 @@ ApplyTransparentHighlights()
 -- --- Theme switcher -----------------------------------------------------------
 
 -- 起動時のテーマ（ここを変えるだけでデフォルト切替）
-vim.g.my_theme = "monokai" -- "monokai" / "onedark" / "tokyonight" / "vscode"
+vim.g.my_theme = "tokyonight" -- "monokai" / "onedark" / "tokyonight" / "vscode"
 
 local M = {}
 
