@@ -190,6 +190,7 @@ obsidian
 ocean-sound-theme
 okteta
 okular
+openai-codex
 openbsd-netcat
 opencl-mesa
 openssh
