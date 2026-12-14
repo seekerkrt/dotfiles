@@ -1,7 +1,7 @@
-model = "gpt-6.2-sol"
+model = "gpt-6.3-astra"
 model_context_window = 1000000
 model_auto_compact_token_limit = 900000
-model_reasoning_effort = "xhigh"
+model_reasoning_effort = "high"
 model_verbosity = "medium"
 approval_policy = "on-request"
 approvals_reviewer = "auto_review"
@@ -77,7 +77,7 @@ allow_local_binding = true
 
 [agents]
 enabled = true
-max_concurrent_threads_per_session = 5
+max_concurrent_threads_per_session = 3
 
 [shell_environment_policy]
 inherit = "all"
