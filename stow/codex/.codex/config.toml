@@ -77,7 +77,7 @@ allow_local_binding = true
 
 [agents]
 enabled = true
-max_concurrent_threads_per_session = 3
+max_concurrent_threads_per_session = 6
 
 [shell_environment_policy]
 inherit = "all"
