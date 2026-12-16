@@ -70,6 +70,7 @@ extends = ":workspace"
 [permissions.workspace-dev.filesystem]
 "~/handoffs" = "write"
 "~/scratch" = "write"
+"~/works" = "write"
 
 [permissions.workspace-dev.network]
 enabled = true
