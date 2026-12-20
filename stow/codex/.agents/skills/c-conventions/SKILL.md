@@ -19,10 +19,10 @@ description: Cコードの生成・編集・review、およびCから利用す�
 
 ## C標準
 
-* C17を共通baselineとする。
+* C23を共通baselineとする。
 * repositoryのbuild設定またはproject規約が別の標準を明示する場合は、project側を優先する。
 * 作業目的に含まれないC標準の引き上げ・引き下げを混ぜない。
-* C17より新しい機能やcompiler拡張を、対応するcompiler設定とproject方針の確認なしに導入しない。
+* C23より新しい機能やcompiler拡張を、対応するcompiler設定とproject方針の確認なしに導入しない。
 * GNU extension、compiler builtin、statement expression、attribute等は、既存利用または明確な必要性がある場合に限る。
 * freestanding環境では、hosted Cで利用可能なstandard library機能が存在するとは仮定しない。
 

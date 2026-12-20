@@ -18,10 +18,10 @@ description: C++コードの生成・編集・review、およびC++から利用�
 
 ## C++標準
 
-- C++20を共通baselineとする。
+- C++23を共通baselineとする。
 - repositoryのbuild設定またはproject規約が別の標準を明示する場合は、project側を優先する。
 - 作業目的に含まれないC++標準の引き上げ・引き下げを混ぜない。
-- C++20より新しい機能やcompiler拡張を、対応するcompiler設定の確認なしに導入しない。
+- C++23より新しい機能やcompiler拡張を、対応するcompiler設定の確認なしに導入しない。
 
 ## 宣言と定義
 
