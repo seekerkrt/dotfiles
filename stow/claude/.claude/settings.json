@@ -167,11 +167,13 @@
     },
     "claude-haiku-5-5": {
       "autoCompactWindow": 1000000
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "xhigh"
     }
   },
   "tui": "fullscreen",
   "autoMemoryEnabled": false,
   "theme": "dark",
-  "autoCompactEnabled": true,
-  "fastMode": true
+  "autoCompactEnabled": true
 }
