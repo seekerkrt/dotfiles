@@ -37,12 +37,31 @@ repositoryの文書が別のsource of truthや優先順位を指定している�
 
 - `~/handoffs/<project>/<scope>/` は永続的な開発記録・引き継ぎ・検証証跡の保存領域とする。
   証跡は再現性・追跡可能性・認証契約を満たす範囲で保存し、保存コストを理由に必要な検証、失敗記録、認証証跡を省略しない。
-- 再生成可能なbuild tree、展開済み外部source tree、dependency checkout、scratch、tmp、大量のtest生成物は、原則として`~/handoffs/`配下へ作成・複製しない。
-  repository固有の正式なbuild・validation treeを優先し、それ以外の独立した一時作業には`~/scratch/`配下を使う。並行sessionやsubagent間で一時作業directoryを共有しない。
-- 再取得・再生成できる依存関係やdownload cacheには、toolの正式なcache領域または`~/.cache/`を使う。
-- 重量級artifactの長期保存が必要な場合は、必要性、対象、再生成可能性、保存先、機密性を明示する。
-  `~/handoffs-archive/`は所有者が管理する重量級証跡の圧縮保管領域とする。`handoff-archive` Skillは選別済みMarkdownのrepository内`docs/handoffs/`への収蔵を扱う。
-- 既存証跡や重量級artifactの圧縮・移動・削除・外部バックアップ、および既存証跡の収蔵は自動実行せず、明示的な許可に従う。
+- 再生成可能なbuild tree、展開済み外部source tree、dependency checkout、
+  scratch、大量のtest生成物は、原則として`~/handoffs/`配下へ作成・複製しない。
+- repository固有の正式なbuild・validation treeを優先する。
+  それ以外の一時作業領域には、原則として`/tmp/`を使用する。
+  一時スクリプト、調査用生成物、試験用fixture、一時展開、
+  検証用コピー、中間成果物等もこれに含む。
+- 以下の場合に限り、`~/scratch/<project>/`の使用を認める。
+  - 再起動やsessionをまたいで作業状態を維持する必要がある場合。
+  - `/tmp/`の容量やメモリ負荷に懸念がある場合。
+  - filesystemの特性や実行制約により`/tmp/`が適さない場合。
+- `~/works/`は提出用アーカイブ、受け渡し用成果物等の一時保管領域とし、
+  一般的な作業directoryとして使用しない。
+- `~/works/`および`~/scratch/`はユーザーが随時整理・削除できる
+  一時領域とし、永続的な開発記録や再現性をこれらの存在に依存させない。
+- 一時作業directoryは作業ごとに一意に作成し、
+  並行sessionやsubagent間で共有しない。
+- 再取得・再生成できる依存関係やdownload cacheには、
+  toolの正式なcache領域または`~/.cache/`を使う。
+- 重量級artifactの長期保存が必要な場合は、
+  必要性、対象、再生成可能性、保存先、機密性を明示する。
+  `~/handoffs-archive/`は所有者が管理する重量級証跡の圧縮保管領域とする。
+  `handoff-archive` Skillは選別済みMarkdownのrepository内
+  `docs/handoffs/`への収蔵を扱う。
+- 既存証跡や重量級artifactの圧縮・移動・削除・外部バックアップ、
+  および既存証跡の収蔵は自動実行せず、明示的な許可に従う。
   一時作業物の作成やownershipによって既存の削除許可境界は変わらない。
 - `/home/<user>` のようなユーザー固有の絶対パスをハードコードしない。
 
