@@ -25,7 +25,7 @@
 	sideband = false
 
 [push]
-	followTags = true
+	followTags = false
 [alias]
     mff = merge --ff-only
 [pager]
